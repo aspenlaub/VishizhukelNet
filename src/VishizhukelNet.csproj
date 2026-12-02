@@ -44,7 +44,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
-    <PackageReference Include="Microsoft.Identity.Client" Version="4.92.0" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.93.0" />
     <PackageReference Include="TashClient" Version="2.0.2672.810" />
     <PackageReference Include="Vishizhukel" Version="2.0.2687.1312" />
   </ItemGroup>
